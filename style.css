@@ -101,3 +101,9 @@ article,.letter,details,#quiz{padding:16px}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 .brand img{display:block;width:128px;filter:brightness(0) invert(1)}
 @media(max-width:800px){.brand img{width:106px}}
+
+.peek{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--gold);margin-top:24px;width:fit-content}
+.peek img{width:60px;height:54px;object-fit:cover;border-radius:8px;border:1px solid #cda36999}
+.peek img:last-of-type{margin-left:8px}
+.peek:hover img{border-color:white}
+@media(max-width:800px){.peek{margin:20px auto 0;gap:5px;font-size:14px}.peek img{width:clamp(34px,12vw,54px);height:44px}}
