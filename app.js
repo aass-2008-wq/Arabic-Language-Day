@@ -41,7 +41,7 @@ function play(){
  buttons.forEach(t=>t.disabled=true)
  buttons[pos].className='correct'
  if(i===pos)score++;else btn.className='wrong'
- $('#answer').innerHTML='<h3>'+(i===pos?'أحسنت، إجابة صحيحة!':'إجابة غير صحيحة')+'</h3>الجذر الصحيح <b>'+root+'</b><div class="family">'+a+'　·　'+b+'</div><button class="cta">التالي ←</button>'
+ $('#answer').innerHTML='<h3>'+(i===pos?'أحسنت، إجابة صحيحة!':'إجابة غير صحيحة')+'</h3>الجذر الصحيح <b>'+root+'</b><div class="family">'+a+'　·　'+b+'</div><button class="cta">التالي</button>'
  $('#answer button').onclick=()=>{index++;play();if(quiz.getBoundingClientRect().top<0)quiz.scrollIntoView()}
  })
 }
