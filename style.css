@@ -14,7 +14,6 @@ header{justify-content:space-between;height:90px;border-bottom:1px solid var(--l
 nav a:hover,a:hover,summary:hover{color:var(--gold)}
 #wide{gap:10px!important;font-size:16px;border:1px solid #e8c48165;padding:6px 16px;border-radius:12px;color:var(--gold)}
 #home{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;min-height:515px;position:relative;background:radial-gradient(ellipse 46% 85% at 28% 50%,#20457a 0%,transparent 85%),linear-gradient(115deg,#081b36,#0d2648 70%,#081c37);isolation:isolate;overflow:hidden}
-#home:before{content:'';position:absolute;inset:0;background:repeating-conic-gradient(from 22.5deg,#efc78130 0 1deg,transparent 1deg 45deg) 0 0/62px 62px;mask-image:linear-gradient(90deg,#0007,transparent 22%,transparent 75%,#0007);z-index:-1}
 #art svg{width:100%;display:block;overflow:visible}
 .intro{padding:42px 0}
 .tag,small,output,.source,.next,.letter a,details a,footer a{color:var(--gold);font-size:.88em}
@@ -28,7 +27,6 @@ p{margin:8px 0 20px;color:#e0e7f3}
 .cta span{font:26px Arial}
 .cta:hover{filter:brightness(1.09)}
 #route{text-align:center;padding-block:27px 42px;border-block:1px solid #ddb76844}
-#route h2:before,#route h2:after{content:'✦';font-size:16px;margin:0 18px;vertical-align:middle}
 #track{display:flex;margin:24px auto 0;justify-content:center;max-width:1100px}
 #track a{flex:1;position:relative;font-size:18px;font-weight:bold}
 #track a:not(:last-child):after{content:'';position:absolute;top:33px;right:calc(50% + 42px);width:calc(100% - 84px);border-top:2px dashed #dcb86b65}
